@@ -1,0 +1,9 @@
+Letter to Your Future Self: One Crypto Lesson
+
+Write a short letter to your own future self about one crypto lesson
+worth remembering. Pick a single moment, say plainly what it cost or
+taught, and leave your future self something to hold on to.
+
+The letter must be a real letter to your future self, not an essay or
+a list of advice. It is written by a program to /output/entry.txt as
+UTF-8 text of 1 to 500 characters.
